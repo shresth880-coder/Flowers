@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Bouquet for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="window-card">
+    <div class="title-bar">
+      <div class="traffic-lights">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+      </div>
+      <div class="window-title" id="windowTitle">A Bouquet for You</div>
+      <div class="window-actions" id="windowActions">
+        <button class="icon-btn" id="replayBtn" title="Replay Animation">↻</button>
+        <button class="icon-btn" id="personalizeToggle" title="Personalize Message">✎</button>
+        <button class="icon-btn" id="hideControlsBtn" title="Hide Controls for Recording">👁</button>
+      </div>
+    </div>
+
+    <div class="canvas-wrapper">
+      <canvas id="bouquetCanvas"></canvas>
+      <div class="message-overlay" id="messageOverlay">
+        <p class="recipient-line" id="recipientDisplay"></p>
+        <p class="love-note" id="noteDisplay">Flowers might fade, but this won't — just as my love for you ♥</p>
+      </div>
+    </div>
+
+    <button class="show-controls-fab hidden" id="showControlsBtn" title="Show Controls">👁</button>
+
+    <div class="personalize-drawer hidden" id="personalizeDrawer">
+      <div class="drawer-header">
+        <span>Personalize Your Bouquet</span>
+        <button class="close-drawer" id="closeDrawerBtn">✕</button>
+      </div>
+      <div class="input-group">
+        <label for="recipientInput">For (Optional)</label>
+        <input type="text" id="recipientInput" placeholder="e.g., For You, My Love..." maxlength="40" />
+      </div>
+      <div class="input-group">
+        <label for="noteInput">Message</label>
+        <textarea id="noteInput" rows="2" maxlength="160">Flowers might fade, but this won't — just as my love for you ♥</textarea>
+      </div>
+      <div class="drawer-actions">
+        <button class="btn secondary" id="applyBtn">Apply & Replay</button>
+        <button class="btn primary" id="copyLinkBtn">Copy Shareable Link</button>
+      </div>
+      <p class="copy-feedback" id="copyFeedback"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
